@@ -1,0 +1,132 @@
+/* Reset default styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #90f8d0; /* light mint background */
+}
+
+/* ---------------- NAVBAR ---------------- */
+.Nav-container {
+  width: 100%;
+  background: #ffe9c6; /* Blue background */
+  padding: 12px 20px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+
+  position: sticky; /* stays on top when scrolling */
+  top: 0;
+  z-index: 1000;
+}
+
+.Nav-container nav {
+  display: flex;
+  justify-content: center; /* center align links */
+  gap: 25px;
+}
+
+.Nav-container nav a {
+  text-decoration: none;
+  color: black;
+  font-size: 1rem;
+  font-weight: bold;
+  transition: color 0.2s ease, transform 0.2s ease;
+}
+
+.Nav-container nav a:hover {
+  color: #ffdd57;
+  transform: scale(1.05);
+}
+
+/* ---------------- TO-DO CARD ---------------- */
+.container {
+  background: #ffe9c6;
+  padding: 25px 30px;
+  border-radius: 15px;
+  box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.15);
+  width: 350px;
+  text-align: center;
+
+  margin: 60px auto; /* space from navbar, centered horizontally */
+}
+
+.container h1 {
+  font-size: 1.6rem;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+/* Input + Button */
+.input-container {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+#todo-input {
+  flex: 1;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  outline: none;
+  transition: border 0.2s ease;
+}
+
+#todo-input:focus {
+  border: 1px solid #007bff;
+}
+
+#add-task-btn {
+  padding: 10px 15px;
+  border: none;
+  background: #007bff;
+  color: white;
+  font-weight: bold;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+#add-task-btn:hover {
+  background: #0056b3;
+}
+
+/* Task list */
+#todo-list {
+  list-style: none;
+  text-align: left;
+}
+
+#todo-list li {
+  background: #f0f4f8;
+  padding: 10px;
+  border-radius: 8px;
+  margin-bottom: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: transform 0.2s ease, background 0.2s ease;
+}
+
+#todo-list li:hover {
+  transform: scale(1.02);
+  background: #e8f0fe;
+}
+
+/* Delete button inside task */
+.delete-btn {
+  background: red;
+  border: none;
+  color: white;
+  padding: 6px 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.8rem;
+}
+
+.delete-btn:hover {
+  background: darkred;
+}

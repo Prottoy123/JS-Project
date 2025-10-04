@@ -1,0 +1,94 @@
+/* Reset some default styling */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+/* Background with gradient */
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #6a11cb 0%, #2575fc 100%);
+  color: #fff;
+}
+
+/* Card container */
+div {
+  text-align: center;
+}
+
+/* Weather Card */
+#weather-info,
+#error-message,
+#city-input,
+#get-weather-btn {
+  transition: all 0.3s ease;
+}
+
+#weather-info,
+#error-message {
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(8px);
+  border-radius: 20px;
+  padding: 20px 30px;
+  margin-top: 20px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+/* Input + Button container */
+input,
+button {
+  padding: 12px 16px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  outline: none;
+}
+
+/* Input */
+#city-input {
+  width: 200px;
+  margin-right: 10px;
+  background: #fff;
+  color: #333;
+}
+
+/* Button */
+#get-weather-btn {
+  background: #ff512f;
+  background: linear-gradient(45deg, #ff512f, #dd2476);
+  color: white;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+#get-weather-btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* Weather display */
+#weather-info h2 {
+  font-size: 24px;
+  margin-bottom: 8px;
+}
+
+#weather-info p {
+  font-size: 18px;
+  margin: 5px 0;
+}
+
+/* Error message */
+#error-message {
+  color: #ff6b6b;
+  font-weight: bold;
+}
+
+/* Hidden class (for JS toggling) */
+.hidden {
+  display: none;
+}
